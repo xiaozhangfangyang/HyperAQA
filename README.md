@@ -19,6 +19,9 @@ python -m pip install -r requirements.txt
 
 ## Data and weights
 
+- Precomputed features and labels (`FineSkiing.npz`) · [Baidu Netdisk](https://pan.baidu.com/s/1IaI8ZhfQY-xqiDTcWfx5Qg?pwd=wu63) · Extraction code `wu63`
+- HyperAQA-V and HyperAQA-VL weights (`weights.zip`) · [Baidu Netdisk](https://pan.baidu.com/s/1w97QYxDq9RSpju0itywIrQ?pwd=yg98) · Extraction code `yg98`
+
 Place `FineSkiing.npz` in the repository root and extract `weights.zip` there.
 Training and evaluation use precomputed features and require no raw frames.
 
