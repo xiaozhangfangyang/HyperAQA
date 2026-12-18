@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.npz
+*.npy
+*.pt
+*.pth
+*.zip
+/weights/
+/frames/
+/runs/
